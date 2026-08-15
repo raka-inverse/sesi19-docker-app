@@ -1,0 +1,12 @@
+{
+  "name": "sesi19-app",
+  "version": "1.0.0",
+  "description": "Aplikasi sederhana untuk Sesi 19 - Docker build & push via GitHub Actions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
